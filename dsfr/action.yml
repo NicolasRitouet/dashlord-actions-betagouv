@@ -17,7 +17,7 @@ runs:
       with:
         node-version: "20"
     - name: Get URL HTML
-      uses: socialgouv/dashlord-actions/get-html@v1
+      uses: betagouv/dashlord-actions/get-html@main
       with:
         url: ${{ inputs.url }}
         output: dsfr-html.html
